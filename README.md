@@ -10,7 +10,7 @@
 
 ## About
 
-I build AI applications and automation workflows that turn messy business processes into reliable systems. I am a fourth-year BS Applied Physics (Computer Science Emphasis) student based in Pasig, Philippines.
+I build AI applications and automation workflows that turn messy business processes into reliable systems. BS Applied Physics (Computer Science Emphasis) student based in Pasig, Philippines.
 
 ## Tech Stack
 
